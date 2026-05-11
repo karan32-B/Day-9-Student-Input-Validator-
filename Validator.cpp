@@ -51,7 +51,7 @@ int main(){
         cout<<" Marks: ";
         cin>>Marks;
 
-        // Validation checks
+        // Validation check
 
         if(!isAlpha(Name)){
             InvalidNameException m;
